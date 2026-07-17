@@ -19,9 +19,9 @@ HTML, CSS, JavaScript, Java, NodeJS, Python, VS Code, git, GitHub
 Express, Flask, Bootstrap, Eclipse, Android Studio, MySQL, SQLite, Linux, Postman
 
 ### Used a little
-[![My Skills](https://skillicons.dev/icons?i=django,php,react,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=django,react,docker)](https://skillicons.dev)
 <br/>
-Django, PHP, React, Docker
+Django, React, Docker
 
 <!--
 **MietVdh/MietVdh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
