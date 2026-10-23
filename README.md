@@ -14,14 +14,14 @@ HTML, CSS, JavaScript, Java, NodeJS, Python, VS Code, git, GitHub
 
 
 ### Familiar with
-[![My Skills](https://skillicons.dev/icons?i=express,flask,bootstrap,eclipse,androidstudio,mysql,sqlite,linux,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=express,react,flask,fastapi,bootstrap,eclipse,androidstudio,mysql,sqlite,linux,postman)](https://skillicons.dev)
 <br/>
-Express, Flask, Bootstrap, Eclipse, Android Studio, MySQL, SQLite, Linux, Postman
+Express, React, Flask, FastAPI, Bootstrap, Eclipse, Android Studio, MySQL, SQLite, Linux, Postman
 
 ### Used a little
-[![My Skills](https://skillicons.dev/icons?i=django,react,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=django,docker)](https://skillicons.dev)
 <br/>
-Django, React, Docker
+Django, Docker
 
 <!--
 **MietVdh/MietVdh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
