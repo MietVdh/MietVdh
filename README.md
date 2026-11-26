@@ -7,16 +7,16 @@ Hello! I'm Miet (pronounced /mit/ - sort of like 'meet'), and I really enjoy pro
 ## 🛠 Tech Stack
 
 ### Most comfortable with
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,java,nodejs,py,vscode,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,js,java,html,css,nodejs,vscode,git,github)](https://skillicons.dev)
 <br/>
-HTML, CSS, JavaScript, Java, NodeJS, Python, VS Code, git, GitHub
+Python, JavaScript, Java, HTML, CSS, NodeJS, VS Code, git, GitHub
 
 
 
 ### Familiar with
-[![My Skills](https://skillicons.dev/icons?i=express,react,flask,fastapi,bootstrap,eclipse,androidstudio,mysql,sqlite,linux,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,express,react,flask,fastapi,bootstrap,eclipse,androidstudio,mysql,sqlite, mongodb,linux,postman)](https://skillicons.dev)
 <br/>
-Express, React, Flask, FastAPI, Bootstrap, Eclipse, Android Studio, MySQL, SQLite, Linux, Postman
+TypeScript, Express, React, Flask, FastAPI, Bootstrap, Eclipse, Android Studio, MySQL, SQLite, MongoDB, Linux, Postman
 
 ### Used a little
 [![My Skills](https://skillicons.dev/icons?i=django,docker)](https://skillicons.dev)
