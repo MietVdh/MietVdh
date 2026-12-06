@@ -14,7 +14,7 @@ Python, JavaScript, Java, HTML, CSS, NodeJS, VS Code, git, GitHub
 
 
 ### Familiar with
-[![My Skills](https://skillicons.dev/icons?i=ts,express,react,flask,fastapi,bootstrap,eclipse,androidstudio,mysql,sqlite, mongodb,linux,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,express,react,flask,fastapi,bootstrap,eclipse,androidstudio,mysql,sqlite,mongodb,linux,postman)](https://skillicons.dev)
 <br/>
 TypeScript, Express, React, Flask, FastAPI, Bootstrap, Eclipse, Android Studio, MySQL, SQLite, MongoDB, Linux, Postman
 
